@@ -13,6 +13,13 @@ public class PlayerController : MonoBehaviour
     public Sprite idleLeft;
     public Sprite idleRight;
 
+    [Header("Idle Bobbing Sprites")]
+    public Sprite idleBobUp;
+    public Sprite idleBobDown;
+    public Sprite idleBobLeft;
+    public Sprite idleBobRight;
+    [Min(0.05f)] public float idleAnimInterval = 0.35f;
+
     [Header("Push Sprites")]
     public Sprite pushUp;
     public Sprite pushDown;
@@ -27,6 +34,8 @@ public class PlayerController : MonoBehaviour
 
     private Vector3 facingDirection = Vector3.down;
     private float pushPoseTimer;
+
+    private float idleAnimTimer;
 
     void Awake()
     {
@@ -45,6 +54,7 @@ public class PlayerController : MonoBehaviour
         }
 
         pushPoseTimer = Mathf.Max(0f, pushPoseTimer - Time.deltaTime);
+        idleAnimTimer += Time.deltaTime;
         
         Vector3 moveDirection = Vector3.zero;
 
@@ -72,6 +82,7 @@ public class PlayerController : MonoBehaviour
             Vector3 previousFacing = facingDirection;
             facingDirection = moveDirection;
             pushPoseTimer = 0f;
+            idleAnimTimer = 0f;
 
             TryMove(moveDirection, previousFacing);
         }
@@ -133,33 +144,41 @@ public class PlayerController : MonoBehaviour
     void UpdateSprite()
     {
         Sprite idleSprite;
+        Sprite idleBobSprite;
         Sprite pushSprite;
 
         if (facingDirection == Vector3.up)
         {
             idleSprite = idleUp;
+            idleBobSprite = idleBobUp;
             pushSprite = pushUp;
         }
         else if (facingDirection == Vector3.left)
         {
             idleSprite = idleLeft;
+            idleBobSprite = idleBobLeft;
             pushSprite = pushLeft;
         }
         else if (facingDirection == Vector3.right)
         {
             idleSprite = idleRight;
+            idleBobSprite = idleBobRight;
             pushSprite = pushRight;
         }
         else
         {
             idleSprite = idleDown;
+            idleBobSprite = idleBobDown;
             pushSprite = pushDown;
         }
+
+        bool useBobFrame = Mathf.FloorToInt(idleAnimTimer / idleAnimInterval) % 2 == 1;
+        Sprite currentIdle = (useBobFrame && idleBobSprite != null) ? idleBobSprite : idleSprite;
 
         Sprite selectedSprite =
             pushPoseTimer > 0f && pushSprite != null
                 ? pushSprite
-                : idleSprite;
+                : currentIdle;
 
         if (selectedSprite != null)
             spriteRenderer.sprite = selectedSprite;

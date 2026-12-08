@@ -49,7 +49,7 @@ AudioMixerController:
   m_EnableSuspend: 1
   m_UpdateMode: 0
   m_ExposedParameters:
-  - guid: 09c9e5a64efd7f74dbf5e320fdb9dedc
+  - guid: 328c182a545ca0d49b069ca5a34f545c
     name: MasterVolume
   - guid: a504e8ff6b6feea49af81eb2c2466c22
     name: SFXVolume

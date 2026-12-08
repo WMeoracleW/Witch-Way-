@@ -55,6 +55,11 @@ MonoBehaviour:
   idleDown: {fileID: 21300000, guid: de482f7b6f16911438806f804d137d5d, type: 3}
   idleLeft: {fileID: 21300000, guid: da9d8321a5f53284cb1dbaf2b2064ce9, type: 3}
   idleRight: {fileID: 21300000, guid: d066533a252f4cd41bdf04b5cff0e8b1, type: 3}
+  idleBobUp: {fileID: 21300000, guid: c44c9b999d83219488eae8a2f9faa024, type: 3}
+  idleBobDown: {fileID: 21300000, guid: 0ef6f0251dd32344d9c22816fde1f3aa, type: 3}
+  idleBobLeft: {fileID: 21300000, guid: 6dcdb87c3b3354c4b876ba7116b2c427, type: 3}
+  idleBobRight: {fileID: 21300000, guid: c1dcc2aa7ffdd5543a56a7d2e3d7e892, type: 3}
+  idleAnimInterval: 0.35
   pushUp: {fileID: 21300000, guid: 08a440b9edead6c488a2d7127baefda6, type: 3}
   pushDown: {fileID: 21300000, guid: 1b2916d187e3f32468eafe576023672d, type: 3}
   pushLeft: {fileID: 21300000, guid: e7e0e46042b41084983c8acac6d5de58, type: 3}
