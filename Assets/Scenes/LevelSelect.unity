@@ -402,11 +402,11 @@ MonoBehaviour:
   gridContent: {fileID: 678811493}
   mainMenuButton: {fileID: 652011353}
   titleFont: {fileID: 11400000, guid: 0d04f5b5b1ac0d743b404a55a7c90ba0, type: 2}
-  bodyFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  doneCardSprite: {fileID: 361157117738591968, guid: 42d6d122178aada47abb861d4acc0ed0, type: 3}
-  activeCardSprite: {fileID: 227712698780692810, guid: 827fafe01fed68941b70d31029e298a9, type: 3}
-  lockedCardSprite: {fileID: -8850069424485836289, guid: 3af2f527041fc2240b68bca49baff298, type: 3}
-  spritesAlreadyHaveStatusLabel: 1
+  bodyFont: {fileID: 11400000, guid: 0d04f5b5b1ac0d743b404a55a7c90ba0, type: 2}
+  doneCardSprite: {fileID: 285694945501975970, guid: 67dd4a6c437ccfa4d80362e4f5c8aff5, type: 3}
+  activeCardSprite: {fileID: 2803955146950545069, guid: 05795d1490f5421418de7dcbf80fbf06, type: 3}
+  lockedCardSprite: {fileID: 1637954016605795844, guid: 9cf7245cae55b8943b56792f730717ce, type: 3}
+  spritesAlreadyHaveStatusLabel: 0
   totalLevels: 50
 --- !u!114 &656039392
 MonoBehaviour:
@@ -1220,8 +1220,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <  MAIN MENU
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 0d04f5b5b1ac0d743b404a55a7c90ba0, type: 2}
+  m_sharedMaterial: {fileID: 6466772326678746009, guid: 0d04f5b5b1ac0d743b404a55a7c90ba0, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

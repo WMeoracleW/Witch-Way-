@@ -125,7 +125,7 @@ public class BoxController : MonoBehaviour
             gameManager.PlaySFX(gameManager.filledHoleSound);
         }
 
-        // Keep the same hole available for Undo.
+       
         coveredHole = hole.gameObject;
         coveredHole.SetActive(false);
 

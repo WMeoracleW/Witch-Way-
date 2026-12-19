@@ -111,7 +111,7 @@ public class LevelSelectUI : MonoBehaviour
 
             if (isDone)
             {
-                stTxt.text = "CLEARED";
+                stTxt.text = "COMPLETED";
                 stTxt.color = DoneLabel;
             }
             else if (isCurrent)
